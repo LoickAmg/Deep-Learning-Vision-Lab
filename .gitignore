@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+data/VOCdevkit/
+data/checkpoints/*.pth
+data/checkpoints/*.keras
+data/results/
+*.bin
+*.safetensors
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store

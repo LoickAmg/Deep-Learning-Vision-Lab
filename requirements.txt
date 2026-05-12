@@ -1,0 +1,16 @@
+# CIFAR-10 (TP3)
+tensorflow>=2.15.0
+scikit-learn>=1.4.0
+seaborn>=0.13.0
+matplotlib>=3.8.0
+
+# VOC Segmentation (TP4)
+torch>=2.2.0
+torchvision>=0.17.0
+albumentations>=1.4.0
+tqdm>=4.66.0
+requests>=2.31.0
+numpy>=1.26.0
+
+# Les deux
+pillow>=10.0.0
